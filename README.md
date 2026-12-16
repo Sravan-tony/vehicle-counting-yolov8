@@ -4,8 +4,8 @@ Count cars, bikes, buses and trucks crossing a line in traffic video, with direc
 
 ![Python](https://img.shields.io/badge/-Python-informational) ![YOLOv8](https://img.shields.io/badge/-YOLOv8-informational) ![ByteTrack](https://img.shields.io/badge/-ByteTrack-informational) ![OpenCV](https://img.shields.io/badge/-OpenCV-informational) ![Computer Vision](https://img.shields.io/badge/-Computer%20Vision-informational)
 
-![Demo](docs/demo.gif)
-<!-- TODO: record a 10–20 s demo and save it as docs/demo.gif -->
+<!-- TODO: record a 10–20 s demo, save it as docs/demo.gif, then add this line here:
+![Demo](docs/demo.gif) -->
 
 ## Overview
 YOLOv8 detects vehicles and ByteTrack gives each one a persistent ID across frames. A vehicle is counted exactly once when its centre crosses a virtual line; direction (up/down) comes from the sign change. Outputs an annotated video and a CSV of every crossing for traffic analysis.
@@ -19,7 +19,7 @@ YOLOv8 detects vehicles and ByteTrack gives each one a persistent ID across fram
 
 ## Architecture
 ```mermaid
-flowchart LR
+flowchart TD
   V[Video / camera] --> Y[YOLOv8 detection]
   Y --> B[ByteTrack IDs]
   B --> L{centre crossed line?}
